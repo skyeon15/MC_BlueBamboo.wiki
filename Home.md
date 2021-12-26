@@ -1,1 +1,1 @@
-Welcome to the MC_BlueBamboo wiki!
+파란대나무는 마인크래프트 플러그인입니다.
